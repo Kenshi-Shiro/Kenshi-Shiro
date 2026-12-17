@@ -1,170 +1,86 @@
-<div align="center">
-  
-  <img src="https://readme-typing-svg.demolab.com/?font=Roboto+Mono&size=35&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Welcome!;Masatoshinn;Developer+%7C+AI+Explorer;Building+Future+With+Code" alt="Typing SVG" />
-  
-</div>
+ <div align="center">
 
+<img src="https://komarev.com/ghpvc/?username=Kenshi-Shiro&style=for-the-badge&color=blueviolet" />
 
-<div align="center">
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=masatoshinn&color=000000&style=for-the-badge&label=👁️+PROFILE+VIEWS)
+# Hello, There! 👋
+### I'm Kenshi-Shiro
 
-</div>
+**Application Developer · Programmer · AI Enthusiast**
 
+*Building ideas into reality, one line of code at a time.*
 
-<div align="center">
-
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Application+Developer;AI+%26+Automation+Enthusiast;Game+Engine+Developer;Open+Source+Creator;Always+Learning+Something+New)](https://git.io/typing-svg)
 
 </div>
-
-
-<br>
-
-
-<div align="center">
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:ffffff&height=200&section=header&text=Masatoshinn&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" alt="Header" />
-  
-</div>
-
 
 ---
 
-<div align="center">
-  
-  ### ⚫ *"Building intelligent systems, exploring the future of technology"* ⚪
-  
-</div>
+### 👨‍💻 About Me
 
-
----
-
-
-## 👨‍💻 About Me
-
-<div align="center">
-
-🚀 Programmer & Future Tech Enthusiast  
-🤖 Exploring Artificial Intelligence & Automation  
-🌐 Building Virtual World Concepts  
-📱 Mobile & Web Application Developer  
-🔐 Interested in Cyber Security  
-💡 Creating innovative digital solutions  
-
-</div>
-
+- 💻 I'm an application developer who loves creating things.
+- 🧠 Interested in Artificial Intelligence and Human Mind.
+- 🤖 Exploring AI automation and robotics.
+- 🎮 Working on **Lumo Engine**, my own game engine.
+- 🌐 Building virtual worlds and web applications.
+- 🔐 Interested in Cybersecurity and software development.
+- 🚀 Always learning, experimenting and building new ideas.
 
 ---
 
-
-## 🛠️ Tech Stack
-
+### 🛠️ Languages & Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css,tailwind,php,dart,flutter,firebase,mongodb,git,github,vscode&perline=7" />
+[![My Skills](https://skillicons.dev/icons?i=java,python,typescript,javascript,react,nodejs,html,css,tailwind,git,github,vscode&perline=6)](https://skillicons.dev)
 
 </div>
 
-
 ---
 
-
-## 🔗 Connect
-
+### 📊 GitHub Statistics
 
 <div align="center">
 
-<a href="https://facebook.com/masatoshinn">
-<img src="https://img.shields.io/badge/Facebook-000000?style=for-the-badge&logo=facebook&logoColor=white"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kenshi-Shiro&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<a href="https://instagram.com/masatoshinn">
-<img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+<img width="49%" src="https://streak-stats.demolab.com?user=Kenshi-Shiro&theme=tokyonight&hide_border=true" />
 
-<a href="https://github.com/masatoshinn">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kenshi-Shiro&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+### 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/Kenshi-Shiro">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Kenshi-Shiro&repo=anizil&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
 
+---
+
+### 🎯 Current Focus
+
+- Developing AI-powered applications.
+- Exploring Robotics and Humanoid AI.
+- Building my own development tools.
+- Learning advanced software architecture.
+- Creating innovative open-source projects.
 
 ---
 
-
-## 📊 GitHub Analytics
-
-
 <div align="center">
 
-<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=masatoshinn&theme=github_dark" />
+### 🌌 Think. Create. Innovate.
 
-<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=masatoshinn&theme=github_dark" />
+**"The future belongs to those who build it."**
 
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Kenshi--Shiro-181717?style=for-the-badge&logo=github)](https://github.com/Kenshi-Shiro)
 
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=masatoshinn&theme=github_dark" />
-
-</div>
-
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=masatoshinn&theme=github-dark&hide_border=true&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF" />
-
-</div>
-
-
----
-
-
-## 🏆 GitHub Trophy
-
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=masatoshinn&theme=darkhub&no-frame=true&row=1&column=6" />
-
-</div>
-
-
----
-
-
-## 📦 Developer Status
-
-
-<div align="center">
-
-<img src="https://img.shields.io/github/followers/masatoshinn?style=for-the-badge&label=Followers&color=000000&logo=github&logoColor=white"/>
-
-<img src="https://img.shields.io/github/stars/masatoshinn?style=for-the-badge&label=Stars&color=000000&logo=github&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Open%20Source-YES-000000?style=for-the-badge&logo=github"/>
-
-<img src="https://img.shields.io/badge/Status-Building%20Future-000000?style=for-the-badge&logo=code"/>
-
-</div>
-
-
----
-
-
-<div align="center">
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:ffffff&height=150&section=footer&text=Thank+You!&fontSize=32&fontColor=fff&animation=twinkling&fontAlignY=65" alt="Footer" />
-  
-</div>
-
-
-<div align="center">
-
-### 💭 *"Code is the language of the future"*
-
-⭐️ From [masatoshinn](https://github.com/masatoshinn)
+[![Website](https://img.shields.io/badge/Website-mostofa.bond-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mostofa.bond)
 
 </div>
